@@ -132,11 +132,11 @@ def run_monitor(app_path):
             power = elementos["power"].iface_value.CurrentValue
             freq = elementos["actual_freq"].iface_value.CurrentValue
             
-            print(f"Corrente de Pico: {pico} A | Corrente do Motor: {motor} A | Frequência nominal: {freq_atual} Hz")
-            print(f"Tensão do motor: {volts} V | Tensão DC: {dcLink} | Potência Ativa {power} VAr")
+            print(f"Corrente de Pico: {pico} A \n| Corrente do Motor: {motor} A |\n Frequência nominal: {freq_atual} Hz")
+            print(f"Tensão do motor: {volts} V |\n Tensão DC: {dcLink} |\n Potência Ativa {power} VAr")
             print(f"Frequência atual {freq} Hz")
             print("===========================NOVA LEITURA======================================")
-            sleep(1)
+            sleep(0.2)
 
         except Exception as e:
             # Se cair aqui, provavelmente o objeto 'elementos' perdeu a referência (app fechou)
